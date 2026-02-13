@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-13T09:38:34 IST" name="Suite" finished-at="2026-02-13T09:38:45 IST" duration-ms="11912">
+    <groups>
+    </groups>
+    <test started-at="2026-02-13T09:38:34 IST" name="TestWithoutProperties" finished-at="2026-02-13T09:38:45 IST" duration-ms="11912">
+      <class name="apiTests.UserTestsUsingProperties">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:apiTests.UserTestsUsingProperties@7817fd62]" started-at="2026-02-13T09:38:34 IST" name="setUp" finished-at="2026-02-13T09:38:36 IST" duration-ms="2046" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPostUser()[pri:1, instance:apiTests.UserTestsUsingProperties@7817fd62]" started-at="2026-02-13T09:38:36 IST" name="testPostUser" finished-at="2026-02-13T09:38:44 IST" duration-ms="7353" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testDeleteUserByName()[pri:2, instance:apiTests.UserTestsUsingProperties@7817fd62]" started-at="2026-02-13T09:38:44 IST" name="testDeleteUserByName" finished-at="2026-02-13T09:38:45 IST" duration-ms="1642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUserByName -->
+      </class> <!-- apiTests.UserTestsUsingProperties -->
+    </test> <!-- TestWithoutProperties -->
+  </suite> <!-- Suite -->
+</testng-results>
